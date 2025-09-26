@@ -1,0 +1,3 @@
+export const APP_URL = "http://localhost:3000";
+export const API_URL = "http://localhost:3001";
+export const WS_URL = "wss://stream.binance.com:9443/ws";

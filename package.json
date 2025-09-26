@@ -1,0 +1,45 @@
+{
+	"name": "web",
+	"version": "0.1.0",
+	"private": true,
+	"scripts": {
+		"dev": "next dev --turbopack",
+		"build": "next build",
+		"start": "next start",
+		"start:server": "json-server --watch db/db.json --port 3001"
+	},
+	"dependencies": {
+		"@hookform/resolvers": "^5.2.2",
+		"@radix-ui/react-avatar": "^1.1.10",
+		"@radix-ui/react-dialog": "^1.1.15",
+		"@radix-ui/react-label": "^2.1.7",
+		"@radix-ui/react-slot": "^1.2.3",
+		"@tanstack/react-form": "^1.12.3",
+		"@tanstack/react-query": "^5.85.5",
+		"class-variance-authority": "^0.7.1",
+		"clsx": "^2.1.1",
+		"json-server": "^1.0.0-beta.3",
+		"lucide-react": "^0.487.0",
+		"next": "15.5.0",
+		"next-themes": "^0.4.6",
+		"radix-ui": "^1.4.2",
+		"react": "19.1.0",
+		"react-dom": "19.1.0",
+		"react-hook-form": "^7.63.0",
+		"sonner": "^2.0.5",
+		"tailwind-merge": "^3.3.1",
+		"tw-animate-css": "^1.3.4",
+		"zod": "^4.1.11",
+		"zustand": "^5.0.8"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.2.4",
+		"@tailwindcss/postcss": "^4.1.10",
+		"@tanstack/react-query-devtools": "^5.85.5",
+		"@types/node": "^20",
+		"@types/react": "~19.1.10",
+		"@types/react-dom": "^19",
+		"tailwindcss": "^4.1.10",
+		"typescript": "^5"
+	}
+}
